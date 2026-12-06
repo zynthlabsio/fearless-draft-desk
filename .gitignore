@@ -1,0 +1,25 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# GRID data — LICENSE RESTRICTION (see README "Data & licensing"):
+# raw GRID files and ANY derivatives must never be committed to this repo.
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb
+grid-data/
+stl-data/
+data-raw/
+
+# Local env
+.env
+.env.local
+
+# OS / editor noise (note: .idea/ and .junie/ are committed ON PURPOSE as
+# JetBrains tooling evidence for the hackathon; only local workspace files
+# inside .idea are ignored)
+.idea/workspace.xml
+.idea/tasks.xml
+.DS_Store

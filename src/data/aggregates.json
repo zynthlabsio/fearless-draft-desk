@@ -1,0 +1,2082 @@
+{
+  "source": "SAMPLE aggregate dataset (synthetic, fixed seed) \u2014 replace with GRID ETL output before final submission",
+  "patch": "25.23 (sample)",
+  "totalGamesAnalyzed": 246,
+  "totalSeriesAnalyzed": 81,
+  "champions": {
+    "Aatrox": {
+      "role": "Top",
+      "picks": 50,
+      "bans": 46,
+      "wins": 22,
+      "firstPicks": 5
+    },
+    "Ahri": {
+      "role": "Mid",
+      "picks": 17,
+      "bans": 13,
+      "wins": 10,
+      "firstPicks": 9
+    },
+    "Akali": {
+      "role": "Mid",
+      "picks": 6,
+      "bans": 15,
+      "wins": 2,
+      "firstPicks": 2
+    },
+    "Alistar": {
+      "role": "Support",
+      "picks": 30,
+      "bans": 34,
+      "wins": 12,
+      "firstPicks": 8
+    },
+    "Ambessa": {
+      "role": "Top",
+      "picks": 17,
+      "bans": 15,
+      "wins": 8,
+      "firstPicks": 9
+    },
+    "Annie": {
+      "role": "Mid",
+      "picks": 23,
+      "bans": 24,
+      "wins": 13,
+      "firstPicks": 10
+    },
+    "Ashe": {
+      "role": "Bot",
+      "picks": 63,
+      "bans": 31,
+      "wins": 34,
+      "firstPicks": 24
+    },
+    "Aurora": {
+      "role": "Mid",
+      "picks": 21,
+      "bans": 10,
+      "wins": 13,
+      "firstPicks": 7
+    },
+    "Azir": {
+      "role": "Mid",
+      "picks": 56,
+      "bans": 47,
+      "wins": 21,
+      "firstPicks": 14
+    },
+    "Bard": {
+      "role": "Support",
+      "picks": 16,
+      "bans": 7,
+      "wins": 9,
+      "firstPicks": 4
+    },
+    "Camille": {
+      "role": "Top",
+      "picks": 35,
+      "bans": 0,
+      "wins": 16,
+      "firstPicks": 4
+    },
+    "Corki": {
+      "role": "Mid",
+      "picks": 53,
+      "bans": 8,
+      "wins": 31,
+      "firstPicks": 17
+    },
+    "Elise": {
+      "role": "Jungle",
+      "picks": 14,
+      "bans": 7,
+      "wins": 7,
+      "firstPicks": 2
+    },
+    "Ezreal": {
+      "role": "Bot",
+      "picks": 36,
+      "bans": 48,
+      "wins": 21,
+      "firstPicks": 13
+    },
+    "Galio": {
+      "role": "Mid",
+      "picks": 48,
+      "bans": 37,
+      "wins": 25,
+      "firstPicks": 17
+    },
+    "Gnar": {
+      "role": "Top",
+      "picks": 39,
+      "bans": 13,
+      "wins": 23,
+      "firstPicks": 9
+    },
+    "Gwen": {
+      "role": "Top",
+      "picks": 24,
+      "bans": 16,
+      "wins": 14,
+      "firstPicks": 11
+    },
+    "Hwei": {
+      "role": "Mid",
+      "picks": 16,
+      "bans": 6,
+      "wins": 7,
+      "firstPicks": 7
+    },
+    "Jayce": {
+      "role": "Top",
+      "picks": 53,
+      "bans": 49,
+      "wins": 21,
+      "firstPicks": 6
+    },
+    "Jinx": {
+      "role": "Bot",
+      "picks": 24,
+      "bans": 20,
+      "wins": 11,
+      "firstPicks": 8
+    },
+    "Kai'Sa": {
+      "role": "Bot",
+      "picks": 50,
+      "bans": 44,
+      "wins": 27,
+      "firstPicks": 8
+    },
+    "Kalista": {
+      "role": "Bot",
+      "picks": 18,
+      "bans": 29,
+      "wins": 8,
+      "firstPicks": 6
+    },
+    "Karma": {
+      "role": "Support",
+      "picks": 66,
+      "bans": 24,
+      "wins": 29,
+      "firstPicks": 33
+    },
+    "Kindred": {
+      "role": "Jungle",
+      "picks": 12,
+      "bans": 4,
+      "wins": 4,
+      "firstPicks": 2
+    },
+    "K'Sante": {
+      "role": "Top",
+      "picks": 68,
+      "bans": 14,
+      "wins": 39,
+      "firstPicks": 31
+    },
+    "LeBlanc": {
+      "role": "Mid",
+      "picks": 18,
+      "bans": 11,
+      "wins": 10,
+      "firstPicks": 7
+    },
+    "Lee Sin": {
+      "role": "Jungle",
+      "picks": 39,
+      "bans": 27,
+      "wins": 15,
+      "firstPicks": 5
+    },
+    "Leona": {
+      "role": "Support",
+      "picks": 29,
+      "bans": 13,
+      "wins": 14,
+      "firstPicks": 6
+    },
+    "Lillia": {
+      "role": "Jungle",
+      "picks": 15,
+      "bans": 26,
+      "wins": 8,
+      "firstPicks": 4
+    },
+    "Lucian": {
+      "role": "Bot",
+      "picks": 44,
+      "bans": 14,
+      "wins": 23,
+      "firstPicks": 23
+    },
+    "Lulu": {
+      "role": "Support",
+      "picks": 30,
+      "bans": 41,
+      "wins": 18,
+      "firstPicks": 5
+    },
+    "Maokai": {
+      "role": "Jungle",
+      "picks": 44,
+      "bans": 43,
+      "wins": 22,
+      "firstPicks": 9
+    },
+    "Mel": {
+      "role": "Mid",
+      "picks": 21,
+      "bans": 25,
+      "wins": 12,
+      "firstPicks": 7
+    },
+    "Miss Fortune": {
+      "role": "Bot",
+      "picks": 20,
+      "bans": 42,
+      "wins": 9,
+      "firstPicks": 4
+    },
+    "Naafiri": {
+      "role": "Jungle",
+      "picks": 23,
+      "bans": 28,
+      "wins": 10,
+      "firstPicks": 3
+    },
+    "Nautilus": {
+      "role": "Support",
+      "picks": 22,
+      "bans": 53,
+      "wins": 8,
+      "firstPicks": 2
+    },
+    "Neeko": {
+      "role": "Support",
+      "picks": 28,
+      "bans": 26,
+      "wins": 11,
+      "firstPicks": 10
+    },
+    "Nidalee": {
+      "role": "Jungle",
+      "picks": 21,
+      "bans": 2,
+      "wins": 8,
+      "firstPicks": 5
+    },
+    "Nocturne": {
+      "role": "Jungle",
+      "picks": 21,
+      "bans": 13,
+      "wins": 11,
+      "firstPicks": 10
+    },
+    "Orianna": {
+      "role": "Mid",
+      "picks": 12,
+      "bans": 9,
+      "wins": 6,
+      "firstPicks": 2
+    },
+    "Pantheon": {
+      "role": "Jungle",
+      "picks": 29,
+      "bans": 30,
+      "wins": 16,
+      "firstPicks": 11
+    },
+    "Poppy": {
+      "role": "Jungle",
+      "picks": 26,
+      "bans": 35,
+      "wins": 10,
+      "firstPicks": 12
+    },
+    "Rakan": {
+      "role": "Support",
+      "picks": 60,
+      "bans": 60,
+      "wins": 29,
+      "firstPicks": 14
+    },
+    "Rell": {
+      "role": "Support",
+      "picks": 22,
+      "bans": 21,
+      "wins": 10,
+      "firstPicks": 2
+    },
+    "Renata Glasc": {
+      "role": "Support",
+      "picks": 22,
+      "bans": 20,
+      "wins": 8,
+      "firstPicks": 7
+    },
+    "Renekton": {
+      "role": "Top",
+      "picks": 38,
+      "bans": 42,
+      "wins": 17,
+      "firstPicks": 4
+    },
+    "Rumble": {
+      "role": "Top",
+      "picks": 23,
+      "bans": 40,
+      "wins": 11,
+      "firstPicks": 5
+    },
+    "Ryze": {
+      "role": "Mid",
+      "picks": 36,
+      "bans": 16,
+      "wins": 20,
+      "firstPicks": 7
+    },
+    "Sejuani": {
+      "role": "Jungle",
+      "picks": 50,
+      "bans": 69,
+      "wins": 22,
+      "firstPicks": 5
+    },
+    "Senna": {
+      "role": "Bot",
+      "picks": 7,
+      "bans": 28,
+      "wins": 3,
+      "firstPicks": 1
+    },
+    "Sion": {
+      "role": "Top",
+      "picks": 32,
+      "bans": 27,
+      "wins": 12,
+      "firstPicks": 4
+    },
+    "Sivir": {
+      "role": "Bot",
+      "picks": 46,
+      "bans": 26,
+      "wins": 25,
+      "firstPicks": 17
+    },
+    "Skarner": {
+      "role": "Jungle",
+      "picks": 23,
+      "bans": 42,
+      "wins": 10,
+      "firstPicks": 3
+    },
+    "Sylas": {
+      "role": "Mid",
+      "picks": 51,
+      "bans": 40,
+      "wins": 26,
+      "firstPicks": 17
+    },
+    "Syndra": {
+      "role": "Mid",
+      "picks": 39,
+      "bans": 61,
+      "wins": 18,
+      "firstPicks": 14
+    },
+    "Taliyah": {
+      "role": "Mid",
+      "picks": 42,
+      "bans": 36,
+      "wins": 16,
+      "firstPicks": 13
+    },
+    "Tristana": {
+      "role": "Mid",
+      "picks": 24,
+      "bans": 35,
+      "wins": 10,
+      "firstPicks": 7
+    },
+    "Varus": {
+      "role": "Bot",
+      "picks": 59,
+      "bans": 36,
+      "wins": 28,
+      "firstPicks": 6
+    },
+    "Vi": {
+      "role": "Jungle",
+      "picks": 14,
+      "bans": 67,
+      "wins": 7,
+      "firstPicks": 5
+    },
+    "Viktor": {
+      "role": "Mid",
+      "picks": 34,
+      "bans": 4,
+      "wins": 13,
+      "firstPicks": 17
+    },
+    "Wukong": {
+      "role": "Jungle",
+      "picks": 46,
+      "bans": 20,
+      "wins": 21,
+      "firstPicks": 10
+    },
+    "Xayah": {
+      "role": "Bot",
+      "picks": 20,
+      "bans": 4,
+      "wins": 11,
+      "firstPicks": 10
+    },
+    "Xin Zhao": {
+      "role": "Jungle",
+      "picks": 51,
+      "bans": 59,
+      "wins": 24,
+      "firstPicks": 19
+    },
+    "Yone": {
+      "role": "Mid",
+      "picks": 33,
+      "bans": 41,
+      "wins": 16,
+      "firstPicks": 15
+    },
+    "Yunara": {
+      "role": "Bot",
+      "picks": 26,
+      "bans": 23,
+      "wins": 13,
+      "firstPicks": 6
+    },
+    "Zeri": {
+      "role": "Bot",
+      "picks": 57,
+      "bans": 36,
+      "wins": 34,
+      "firstPicks": 5
+    },
+    "Ziggs": {
+      "role": "Bot",
+      "picks": 7,
+      "bans": 26,
+      "wins": 4,
+      "firstPicks": 1
+    }
+  },
+  "teams": {
+    "Cloud9": {
+      "gamesAnalyzed": 36,
+      "seriesAnalyzed": 12,
+      "tendencies": [
+        {
+          "champion": "Wukong",
+          "picks": 14,
+          "wins": 6,
+          "firstPicks": 6,
+          "bansAgainst": 20
+        },
+        {
+          "champion": "Gwen",
+          "picks": 14,
+          "wins": 5,
+          "firstPicks": 6,
+          "bansAgainst": 14
+        },
+        {
+          "champion": "Galio",
+          "picks": 13,
+          "wins": 5,
+          "firstPicks": 1,
+          "bansAgainst": 5
+        },
+        {
+          "champion": "Annie",
+          "picks": 13,
+          "wins": 4,
+          "firstPicks": 2,
+          "bansAgainst": 12
+        },
+        {
+          "champion": "Ziggs",
+          "picks": 12,
+          "wins": 6,
+          "firstPicks": 3,
+          "bansAgainst": 18
+        },
+        {
+          "champion": "Syndra",
+          "picks": 12,
+          "wins": 5,
+          "firstPicks": 4,
+          "bansAgainst": 13
+        },
+        {
+          "champion": "Rakan",
+          "picks": 11,
+          "wins": 4,
+          "firstPicks": 6,
+          "bansAgainst": 13
+        },
+        {
+          "champion": "Kindred",
+          "picks": 9,
+          "wins": 3,
+          "firstPicks": 3,
+          "bansAgainst": 12
+        },
+        {
+          "champion": "Sejuani",
+          "picks": 9,
+          "wins": 5,
+          "firstPicks": 4,
+          "bansAgainst": 12
+        },
+        {
+          "champion": "Orianna",
+          "picks": 8,
+          "wins": 5,
+          "firstPicks": 1,
+          "bansAgainst": 3
+        },
+        {
+          "champion": "Leona",
+          "picks": 7,
+          "wins": 2,
+          "firstPicks": 1,
+          "bansAgainst": 5
+        },
+        {
+          "champion": "Neeko",
+          "picks": 7,
+          "wins": 4,
+          "firstPicks": 1,
+          "bansAgainst": 6
+        },
+        {
+          "champion": "Nidalee",
+          "picks": 2,
+          "wins": 0,
+          "firstPicks": 0,
+          "bansAgainst": 2
+        },
+        {
+          "champion": "Miss Fortune",
+          "picks": 2,
+          "wins": 1,
+          "firstPicks": 1,
+          "bansAgainst": 2
+        }
+      ],
+      "players": [
+        {
+          "player": "Thanatos",
+          "role": "Top",
+          "pool": [
+            {
+              "champion": "Jayce",
+              "games": 16,
+              "wins": 8
+            },
+            {
+              "champion": "K'Sante",
+              "games": 14,
+              "wins": 7
+            },
+            {
+              "champion": "Camille",
+              "games": 13,
+              "wins": 8
+            },
+            {
+              "champion": "Gnar",
+              "games": 13,
+              "wins": 8
+            },
+            {
+              "champion": "Ambessa",
+              "games": 7,
+              "wins": 4
+            }
+          ]
+        },
+        {
+          "player": "Blaber",
+          "role": "Jungle",
+          "pool": [
+            {
+              "champion": "Skarner",
+              "games": 18,
+              "wins": 8
+            },
+            {
+              "champion": "Naafiri",
+              "games": 12,
+              "wins": 8
+            },
+            {
+              "champion": "Sejuani",
+              "games": 9,
+              "wins": 2
+            },
+            {
+              "champion": "Maokai",
+              "games": 7,
+              "wins": 4
+            },
+            {
+              "champion": "Lee Sin",
+              "games": 6,
+              "wins": 3
+            }
+          ]
+        },
+        {
+          "player": "Loki",
+          "role": "Mid",
+          "pool": [
+            {
+              "champion": "Taliyah",
+              "games": 16,
+              "wins": 9
+            },
+            {
+              "champion": "LeBlanc",
+              "games": 16,
+              "wins": 6
+            },
+            {
+              "champion": "Azir",
+              "games": 9,
+              "wins": 6
+            },
+            {
+              "champion": "Hwei",
+              "games": 9,
+              "wins": 4
+            },
+            {
+              "champion": "Orianna",
+              "games": 8,
+              "wins": 4
+            }
+          ]
+        },
+        {
+          "player": "Zven",
+          "role": "Bot",
+          "pool": [
+            {
+              "champion": "Senna",
+              "games": 17,
+              "wins": 10
+            },
+            {
+              "champion": "Lucian",
+              "games": 16,
+              "wins": 7
+            },
+            {
+              "champion": "Sivir",
+              "games": 15,
+              "wins": 9
+            },
+            {
+              "champion": "Kalista",
+              "games": 10,
+              "wins": 6
+            },
+            {
+              "champion": "Ashe",
+              "games": 4,
+              "wins": 2
+            }
+          ]
+        },
+        {
+          "player": "Vulcan",
+          "role": "Support",
+          "pool": [
+            {
+              "champion": "Leona",
+              "games": 16,
+              "wins": 5
+            },
+            {
+              "champion": "Rell",
+              "games": 15,
+              "wins": 6
+            },
+            {
+              "champion": "Renata Glasc",
+              "games": 13,
+              "wins": 7
+            },
+            {
+              "champion": "Lulu",
+              "games": 9,
+              "wins": 6
+            },
+            {
+              "champion": "Alistar",
+              "games": 6,
+              "wins": 2
+            }
+          ]
+        }
+      ]
+    },
+    "T1": {
+      "gamesAnalyzed": 46,
+      "seriesAnalyzed": 15,
+      "tendencies": [
+        {
+          "champion": "Rell",
+          "picks": 18,
+          "wins": 9,
+          "firstPicks": 5,
+          "bansAgainst": 19
+        },
+        {
+          "champion": "Maokai",
+          "picks": 17,
+          "wins": 9,
+          "firstPicks": 9,
+          "bansAgainst": 23
+        },
+        {
+          "champion": "Ezreal",
+          "picks": 14,
+          "wins": 7,
+          "firstPicks": 3,
+          "bansAgainst": 18
+        },
+        {
+          "champion": "Kai'Sa",
+          "picks": 13,
+          "wins": 8,
+          "firstPicks": 5,
+          "bansAgainst": 16
+        },
+        {
+          "champion": "Renekton",
+          "picks": 11,
+          "wins": 4,
+          "firstPicks": 1,
+          "bansAgainst": 16
+        },
+        {
+          "champion": "Poppy",
+          "picks": 11,
+          "wins": 4,
+          "firstPicks": 3,
+          "bansAgainst": 7
+        },
+        {
+          "champion": "Orianna",
+          "picks": 10,
+          "wins": 4,
+          "firstPicks": 3,
+          "bansAgainst": 15
+        },
+        {
+          "champion": "Vi",
+          "picks": 9,
+          "wins": 4,
+          "firstPicks": 2,
+          "bansAgainst": 10
+        },
+        {
+          "champion": "Ambessa",
+          "picks": 7,
+          "wins": 3,
+          "firstPicks": 3,
+          "bansAgainst": 7
+        },
+        {
+          "champion": "Akali",
+          "picks": 7,
+          "wins": 4,
+          "firstPicks": 3,
+          "bansAgainst": 8
+        },
+        {
+          "champion": "Syndra",
+          "picks": 6,
+          "wins": 2,
+          "firstPicks": 1,
+          "bansAgainst": 7
+        },
+        {
+          "champion": "Wukong",
+          "picks": 5,
+          "wins": 2,
+          "firstPicks": 2,
+          "bansAgainst": 1
+        },
+        {
+          "champion": "Miss Fortune",
+          "picks": 5,
+          "wins": 2,
+          "firstPicks": 1,
+          "bansAgainst": 6
+        },
+        {
+          "champion": "Aatrox",
+          "picks": 4,
+          "wins": 1,
+          "firstPicks": 1,
+          "bansAgainst": 5
+        }
+      ],
+      "players": [
+        {
+          "player": "Doran",
+          "role": "Top",
+          "pool": [
+            {
+              "champion": "K'Sante",
+              "games": 22,
+              "wins": 15
+            },
+            {
+              "champion": "Rumble",
+              "games": 21,
+              "wins": 10
+            },
+            {
+              "champion": "Renekton",
+              "games": 17,
+              "wins": 9
+            },
+            {
+              "champion": "Gnar",
+              "games": 14,
+              "wins": 4
+            },
+            {
+              "champion": "Sion",
+              "games": 12,
+              "wins": 5
+            }
+          ]
+        },
+        {
+          "player": "Oner",
+          "role": "Jungle",
+          "pool": [
+            {
+              "champion": "Nocturne",
+              "games": 21,
+              "wins": 12
+            },
+            {
+              "champion": "Poppy",
+              "games": 12,
+              "wins": 4
+            },
+            {
+              "champion": "Lillia",
+              "games": 7,
+              "wins": 3
+            },
+            {
+              "champion": "Nidalee",
+              "games": 5,
+              "wins": 3
+            },
+            {
+              "champion": "Wukong",
+              "games": 2,
+              "wins": 1
+            }
+          ]
+        },
+        {
+          "player": "Faker",
+          "role": "Mid",
+          "pool": [
+            {
+              "champion": "Galio",
+              "games": 21,
+              "wins": 13
+            },
+            {
+              "champion": "Hwei",
+              "games": 21,
+              "wins": 12
+            },
+            {
+              "champion": "Sylas",
+              "games": 20,
+              "wins": 12
+            },
+            {
+              "champion": "Syndra",
+              "games": 13,
+              "wins": 4
+            },
+            {
+              "champion": "Aurora",
+              "games": 8,
+              "wins": 3
+            }
+          ]
+        },
+        {
+          "player": "Gumayusi",
+          "role": "Bot",
+          "pool": [
+            {
+              "champion": "Jinx",
+              "games": 18,
+              "wins": 11
+            },
+            {
+              "champion": "Miss Fortune",
+              "games": 15,
+              "wins": 9
+            },
+            {
+              "champion": "Kalista",
+              "games": 9,
+              "wins": 6
+            },
+            {
+              "champion": "Varus",
+              "games": 9,
+              "wins": 4
+            },
+            {
+              "champion": "Ashe",
+              "games": 6,
+              "wins": 3
+            }
+          ]
+        },
+        {
+          "player": "Keria",
+          "role": "Support",
+          "pool": [
+            {
+              "champion": "Leona",
+              "games": 15,
+              "wins": 6
+            },
+            {
+              "champion": "Neeko",
+              "games": 12,
+              "wins": 3
+            },
+            {
+              "champion": "Karma",
+              "games": 11,
+              "wins": 6
+            },
+            {
+              "champion": "Alistar",
+              "games": 6,
+              "wins": 3
+            },
+            {
+              "champion": "Renata Glasc",
+              "games": 5,
+              "wins": 3
+            }
+          ]
+        }
+      ]
+    },
+    "Gen.G": {
+      "gamesAnalyzed": 35,
+      "seriesAnalyzed": 11,
+      "tendencies": [
+        {
+          "champion": "Poppy",
+          "picks": 13,
+          "wins": 5,
+          "firstPicks": 7,
+          "bansAgainst": 19
+        },
+        {
+          "champion": "Ahri",
+          "picks": 13,
+          "wins": 4,
+          "firstPicks": 6,
+          "bansAgainst": 6
+        },
+        {
+          "champion": "Nautilus",
+          "picks": 13,
+          "wins": 5,
+          "firstPicks": 3,
+          "bansAgainst": 7
+        },
+        {
+          "champion": "Yone",
+          "picks": 13,
+          "wins": 8,
+          "firstPicks": 2,
+          "bansAgainst": 9
+        },
+        {
+          "champion": "Sejuani",
+          "picks": 10,
+          "wins": 4,
+          "firstPicks": 1,
+          "bansAgainst": 9
+        },
+        {
+          "champion": "Kindred",
+          "picks": 10,
+          "wins": 3,
+          "firstPicks": 5,
+          "bansAgainst": 15
+        },
+        {
+          "champion": "Tristana",
+          "picks": 10,
+          "wins": 4,
+          "firstPicks": 5,
+          "bansAgainst": 2
+        },
+        {
+          "champion": "Jayce",
+          "picks": 8,
+          "wins": 3,
+          "firstPicks": 2,
+          "bansAgainst": 9
+        },
+        {
+          "champion": "Aurora",
+          "picks": 8,
+          "wins": 3,
+          "firstPicks": 2,
+          "bansAgainst": 10
+        },
+        {
+          "champion": "Ryze",
+          "picks": 8,
+          "wins": 2,
+          "firstPicks": 3,
+          "bansAgainst": 7
+        },
+        {
+          "champion": "Xin Zhao",
+          "picks": 7,
+          "wins": 4,
+          "firstPicks": 3,
+          "bansAgainst": 10
+        },
+        {
+          "champion": "Mel",
+          "picks": 5,
+          "wins": 2,
+          "firstPicks": 2,
+          "bansAgainst": 2
+        },
+        {
+          "champion": "Zeri",
+          "picks": 4,
+          "wins": 2,
+          "firstPicks": 1,
+          "bansAgainst": 6
+        },
+        {
+          "champion": "Kalista",
+          "picks": 3,
+          "wins": 1,
+          "firstPicks": 0,
+          "bansAgainst": 2
+        }
+      ],
+      "players": [
+        {
+          "player": "Kiin",
+          "role": "Top",
+          "pool": [
+            {
+              "champion": "K'Sante",
+              "games": 15,
+              "wins": 7
+            },
+            {
+              "champion": "Renekton",
+              "games": 12,
+              "wins": 4
+            },
+            {
+              "champion": "Rumble",
+              "games": 8,
+              "wins": 4
+            },
+            {
+              "champion": "Gwen",
+              "games": 4,
+              "wins": 2
+            },
+            {
+              "champion": "Sion",
+              "games": 4,
+              "wins": 2
+            }
+          ]
+        },
+        {
+          "player": "Canyon",
+          "role": "Jungle",
+          "pool": [
+            {
+              "champion": "Nocturne",
+              "games": 17,
+              "wins": 11
+            },
+            {
+              "champion": "Sejuani",
+              "games": 13,
+              "wins": 6
+            },
+            {
+              "champion": "Elise",
+              "games": 10,
+              "wins": 3
+            },
+            {
+              "champion": "Poppy",
+              "games": 10,
+              "wins": 3
+            },
+            {
+              "champion": "Lee Sin",
+              "games": 7,
+              "wins": 3
+            }
+          ]
+        },
+        {
+          "player": "Chovy",
+          "role": "Mid",
+          "pool": [
+            {
+              "champion": "Orianna",
+              "games": 12,
+              "wins": 6
+            },
+            {
+              "champion": "Ryze",
+              "games": 10,
+              "wins": 6
+            },
+            {
+              "champion": "Ahri",
+              "games": 9,
+              "wins": 5
+            },
+            {
+              "champion": "Galio",
+              "games": 7,
+              "wins": 3
+            },
+            {
+              "champion": "Hwei",
+              "games": 2,
+              "wins": 0
+            }
+          ]
+        },
+        {
+          "player": "Ruler",
+          "role": "Bot",
+          "pool": [
+            {
+              "champion": "Lucian",
+              "games": 14,
+              "wins": 8
+            },
+            {
+              "champion": "Zeri",
+              "games": 12,
+              "wins": 5
+            },
+            {
+              "champion": "Sivir",
+              "games": 11,
+              "wins": 3
+            },
+            {
+              "champion": "Ashe",
+              "games": 10,
+              "wins": 7
+            },
+            {
+              "champion": "Senna",
+              "games": 6,
+              "wins": 2
+            }
+          ]
+        },
+        {
+          "player": "Duro",
+          "role": "Support",
+          "pool": [
+            {
+              "champion": "Neeko",
+              "games": 15,
+              "wins": 6
+            },
+            {
+              "champion": "Bard",
+              "games": 11,
+              "wins": 4
+            },
+            {
+              "champion": "Alistar",
+              "games": 6,
+              "wins": 1
+            },
+            {
+              "champion": "Karma",
+              "games": 6,
+              "wins": 2
+            },
+            {
+              "champion": "Lulu",
+              "games": 5,
+              "wins": 3
+            }
+          ]
+        }
+      ]
+    },
+    "G2 Esports": {
+      "gamesAnalyzed": 48,
+      "seriesAnalyzed": 16,
+      "tendencies": [
+        {
+          "champion": "Yone",
+          "picks": 19,
+          "wins": 12,
+          "firstPicks": 3,
+          "bansAgainst": 25
+        },
+        {
+          "champion": "Ezreal",
+          "picks": 19,
+          "wins": 12,
+          "firstPicks": 3,
+          "bansAgainst": 13
+        },
+        {
+          "champion": "Zeri",
+          "picks": 18,
+          "wins": 6,
+          "firstPicks": 6,
+          "bansAgainst": 5
+        },
+        {
+          "champion": "Orianna",
+          "picks": 15,
+          "wins": 7,
+          "firstPicks": 6,
+          "bansAgainst": 16
+        },
+        {
+          "champion": "Kai'Sa",
+          "picks": 15,
+          "wins": 10,
+          "firstPicks": 5,
+          "bansAgainst": 6
+        },
+        {
+          "champion": "Rell",
+          "picks": 14,
+          "wins": 5,
+          "firstPicks": 7,
+          "bansAgainst": 8
+        },
+        {
+          "champion": "Sejuani",
+          "picks": 13,
+          "wins": 4,
+          "firstPicks": 3,
+          "bansAgainst": 12
+        },
+        {
+          "champion": "Azir",
+          "picks": 9,
+          "wins": 5,
+          "firstPicks": 1,
+          "bansAgainst": 5
+        },
+        {
+          "champion": "Leona",
+          "picks": 9,
+          "wins": 5,
+          "firstPicks": 4,
+          "bansAgainst": 12
+        },
+        {
+          "champion": "Lucian",
+          "picks": 7,
+          "wins": 4,
+          "firstPicks": 1,
+          "bansAgainst": 3
+        },
+        {
+          "champion": "Rumble",
+          "picks": 7,
+          "wins": 4,
+          "firstPicks": 1,
+          "bansAgainst": 5
+        },
+        {
+          "champion": "Karma",
+          "picks": 4,
+          "wins": 2,
+          "firstPicks": 1,
+          "bansAgainst": 1
+        },
+        {
+          "champion": "Rakan",
+          "picks": 4,
+          "wins": 1,
+          "firstPicks": 0,
+          "bansAgainst": 4
+        },
+        {
+          "champion": "Viktor",
+          "picks": 2,
+          "wins": 1,
+          "firstPicks": 1,
+          "bansAgainst": 1
+        }
+      ],
+      "players": [
+        {
+          "player": "BrokenBlade",
+          "role": "Top",
+          "pool": [
+            {
+              "champion": "Sion",
+              "games": 22,
+              "wins": 15
+            },
+            {
+              "champion": "K'Sante",
+              "games": 22,
+              "wins": 9
+            },
+            {
+              "champion": "Gwen",
+              "games": 19,
+              "wins": 12
+            },
+            {
+              "champion": "Renekton",
+              "games": 13,
+              "wins": 8
+            },
+            {
+              "champion": "Gnar",
+              "games": 4,
+              "wins": 1
+            }
+          ]
+        },
+        {
+          "player": "SkewMond",
+          "role": "Jungle",
+          "pool": [
+            {
+              "champion": "Maokai",
+              "games": 19,
+              "wins": 7
+            },
+            {
+              "champion": "Vi",
+              "games": 17,
+              "wins": 12
+            },
+            {
+              "champion": "Nidalee",
+              "games": 16,
+              "wins": 7
+            },
+            {
+              "champion": "Lee Sin",
+              "games": 11,
+              "wins": 3
+            },
+            {
+              "champion": "Wukong",
+              "games": 10,
+              "wins": 3
+            }
+          ]
+        },
+        {
+          "player": "Caps",
+          "role": "Mid",
+          "pool": [
+            {
+              "champion": "Galio",
+              "games": 22,
+              "wins": 9
+            },
+            {
+              "champion": "LeBlanc",
+              "games": 19,
+              "wins": 12
+            },
+            {
+              "champion": "Annie",
+              "games": 18,
+              "wins": 6
+            },
+            {
+              "champion": "Syndra",
+              "games": 12,
+              "wins": 6
+            },
+            {
+              "champion": "Orianna",
+              "games": 9,
+              "wins": 3
+            }
+          ]
+        },
+        {
+          "player": "Hans Sama",
+          "role": "Bot",
+          "pool": [
+            {
+              "champion": "Senna",
+              "games": 23,
+              "wins": 16
+            },
+            {
+              "champion": "Jinx",
+              "games": 17,
+              "wins": 5
+            },
+            {
+              "champion": "Lucian",
+              "games": 15,
+              "wins": 9
+            },
+            {
+              "champion": "Ziggs",
+              "games": 6,
+              "wins": 3
+            },
+            {
+              "champion": "Kai'Sa",
+              "games": 5,
+              "wins": 3
+            }
+          ]
+        },
+        {
+          "player": "Labrov",
+          "role": "Support",
+          "pool": [
+            {
+              "champion": "Renata Glasc",
+              "games": 24,
+              "wins": 12
+            },
+            {
+              "champion": "Karma",
+              "games": 19,
+              "wins": 13
+            },
+            {
+              "champion": "Leona",
+              "games": 17,
+              "wins": 8
+            },
+            {
+              "champion": "Alistar",
+              "games": 12,
+              "wins": 5
+            },
+            {
+              "champion": "Rakan",
+              "games": 5,
+              "wins": 2
+            }
+          ]
+        }
+      ]
+    },
+    "FlyQuest": {
+      "gamesAnalyzed": 45,
+      "seriesAnalyzed": 15,
+      "tendencies": [
+        {
+          "champion": "Lillia",
+          "picks": 17,
+          "wins": 8,
+          "firstPicks": 6,
+          "bansAgainst": 4
+        },
+        {
+          "champion": "Nautilus",
+          "picks": 17,
+          "wins": 7,
+          "firstPicks": 9,
+          "bansAgainst": 16
+        },
+        {
+          "champion": "Karma",
+          "picks": 14,
+          "wins": 7,
+          "firstPicks": 6,
+          "bansAgainst": 19
+        },
+        {
+          "champion": "Lulu",
+          "picks": 11,
+          "wins": 7,
+          "firstPicks": 2,
+          "bansAgainst": 16
+        },
+        {
+          "champion": "LeBlanc",
+          "picks": 11,
+          "wins": 4,
+          "firstPicks": 2,
+          "bansAgainst": 16
+        },
+        {
+          "champion": "Leona",
+          "picks": 11,
+          "wins": 3,
+          "firstPicks": 1,
+          "bansAgainst": 15
+        },
+        {
+          "champion": "Tristana",
+          "picks": 10,
+          "wins": 5,
+          "firstPicks": 1,
+          "bansAgainst": 14
+        },
+        {
+          "champion": "Alistar",
+          "picks": 10,
+          "wins": 6,
+          "firstPicks": 2,
+          "bansAgainst": 7
+        },
+        {
+          "champion": "Nidalee",
+          "picks": 9,
+          "wins": 3,
+          "firstPicks": 1,
+          "bansAgainst": 10
+        },
+        {
+          "champion": "Xayah",
+          "picks": 8,
+          "wins": 2,
+          "firstPicks": 2,
+          "bansAgainst": 11
+        },
+        {
+          "champion": "Orianna",
+          "picks": 6,
+          "wins": 2,
+          "firstPicks": 1,
+          "bansAgainst": 4
+        },
+        {
+          "champion": "Skarner",
+          "picks": 5,
+          "wins": 3,
+          "firstPicks": 1,
+          "bansAgainst": 1
+        },
+        {
+          "champion": "Corki",
+          "picks": 4,
+          "wins": 1,
+          "firstPicks": 0,
+          "bansAgainst": 4
+        },
+        {
+          "champion": "Azir",
+          "picks": 3,
+          "wins": 1,
+          "firstPicks": 0,
+          "bansAgainst": 1
+        }
+      ],
+      "players": [
+        {
+          "player": "Bwipo",
+          "role": "Top",
+          "pool": [
+            {
+              "champion": "Gnar",
+              "games": 21,
+              "wins": 10
+            },
+            {
+              "champion": "Renekton",
+              "games": 20,
+              "wins": 11
+            },
+            {
+              "champion": "K'Sante",
+              "games": 15,
+              "wins": 5
+            },
+            {
+              "champion": "Sion",
+              "games": 14,
+              "wins": 6
+            },
+            {
+              "champion": "Ambessa",
+              "games": 13,
+              "wins": 5
+            }
+          ]
+        },
+        {
+          "player": "Inspired",
+          "role": "Jungle",
+          "pool": [
+            {
+              "champion": "Lillia",
+              "games": 21,
+              "wins": 13
+            },
+            {
+              "champion": "Elise",
+              "games": 20,
+              "wins": 8
+            },
+            {
+              "champion": "Lee Sin",
+              "games": 16,
+              "wins": 8
+            },
+            {
+              "champion": "Maokai",
+              "games": 12,
+              "wins": 4
+            },
+            {
+              "champion": "Nidalee",
+              "games": 7,
+              "wins": 4
+            }
+          ]
+        },
+        {
+          "player": "Quad",
+          "role": "Mid",
+          "pool": [
+            {
+              "champion": "Mel",
+              "games": 19,
+              "wins": 13
+            },
+            {
+              "champion": "Ryze",
+              "games": 15,
+              "wins": 7
+            },
+            {
+              "champion": "Aurora",
+              "games": 8,
+              "wins": 5
+            },
+            {
+              "champion": "Ahri",
+              "games": 7,
+              "wins": 4
+            },
+            {
+              "champion": "Taliyah",
+              "games": 6,
+              "wins": 2
+            }
+          ]
+        },
+        {
+          "player": "Massu",
+          "role": "Bot",
+          "pool": [
+            {
+              "champion": "Lucian",
+              "games": 14,
+              "wins": 7
+            },
+            {
+              "champion": "Zeri",
+              "games": 10,
+              "wins": 5
+            },
+            {
+              "champion": "Miss Fortune",
+              "games": 8,
+              "wins": 5
+            },
+            {
+              "champion": "Xayah",
+              "games": 4,
+              "wins": 1
+            },
+            {
+              "champion": "Ezreal",
+              "games": 3,
+              "wins": 1
+            }
+          ]
+        },
+        {
+          "player": "Busio",
+          "role": "Support",
+          "pool": [
+            {
+              "champion": "Lulu",
+              "games": 19,
+              "wins": 6
+            },
+            {
+              "champion": "Nautilus",
+              "games": 17,
+              "wins": 5
+            },
+            {
+              "champion": "Rakan",
+              "games": 11,
+              "wins": 6
+            },
+            {
+              "champion": "Karma",
+              "games": 11,
+              "wins": 6
+            },
+            {
+              "champion": "Renata Glasc",
+              "games": 4,
+              "wins": 1
+            }
+          ]
+        }
+      ]
+    },
+    "Team Liquid": {
+      "gamesAnalyzed": 36,
+      "seriesAnalyzed": 12,
+      "tendencies": [
+        {
+          "champion": "Xin Zhao",
+          "picks": 14,
+          "wins": 6,
+          "firstPicks": 5,
+          "bansAgainst": 9
+        },
+        {
+          "champion": "Azir",
+          "picks": 14,
+          "wins": 7,
+          "firstPicks": 5,
+          "bansAgainst": 16
+        },
+        {
+          "champion": "Varus",
+          "picks": 12,
+          "wins": 5,
+          "firstPicks": 6,
+          "bansAgainst": 12
+        },
+        {
+          "champion": "Hwei",
+          "picks": 11,
+          "wins": 6,
+          "firstPicks": 3,
+          "bansAgainst": 17
+        },
+        {
+          "champion": "Orianna",
+          "picks": 10,
+          "wins": 5,
+          "firstPicks": 5,
+          "bansAgainst": 4
+        },
+        {
+          "champion": "Aurora",
+          "picks": 7,
+          "wins": 3,
+          "firstPicks": 1,
+          "bansAgainst": 9
+        },
+        {
+          "champion": "Rell",
+          "picks": 6,
+          "wins": 2,
+          "firstPicks": 1,
+          "bansAgainst": 2
+        },
+        {
+          "champion": "Wukong",
+          "picks": 6,
+          "wins": 2,
+          "firstPicks": 2,
+          "bansAgainst": 9
+        },
+        {
+          "champion": "Bard",
+          "picks": 6,
+          "wins": 3,
+          "firstPicks": 2,
+          "bansAgainst": 8
+        },
+        {
+          "champion": "Pantheon",
+          "picks": 5,
+          "wins": 2,
+          "firstPicks": 0,
+          "bansAgainst": 1
+        },
+        {
+          "champion": "Zeri",
+          "picks": 5,
+          "wins": 2,
+          "firstPicks": 2,
+          "bansAgainst": 4
+        },
+        {
+          "champion": "Corki",
+          "picks": 2,
+          "wins": 0,
+          "firstPicks": 0,
+          "bansAgainst": 1
+        },
+        {
+          "champion": "Aatrox",
+          "picks": 2,
+          "wins": 1,
+          "firstPicks": 0,
+          "bansAgainst": 1
+        },
+        {
+          "champion": "Ambessa",
+          "picks": 2,
+          "wins": 1,
+          "firstPicks": 0,
+          "bansAgainst": 2
+        }
+      ],
+      "players": [
+        {
+          "player": "Impact",
+          "role": "Top",
+          "pool": [
+            {
+              "champion": "Jayce",
+              "games": 15,
+              "wins": 4
+            },
+            {
+              "champion": "Aatrox",
+              "games": 11,
+              "wins": 6
+            },
+            {
+              "champion": "Rumble",
+              "games": 9,
+              "wins": 6
+            },
+            {
+              "champion": "Ambessa",
+              "games": 5,
+              "wins": 2
+            },
+            {
+              "champion": "Sion",
+              "games": 3,
+              "wins": 1
+            }
+          ]
+        },
+        {
+          "player": "UmTi",
+          "role": "Jungle",
+          "pool": [
+            {
+              "champion": "Wukong",
+              "games": 18,
+              "wins": 9
+            },
+            {
+              "champion": "Lillia",
+              "games": 16,
+              "wins": 4
+            },
+            {
+              "champion": "Poppy",
+              "games": 13,
+              "wins": 4
+            },
+            {
+              "champion": "Nidalee",
+              "games": 11,
+              "wins": 5
+            },
+            {
+              "champion": "Sejuani",
+              "games": 4,
+              "wins": 1
+            }
+          ]
+        },
+        {
+          "player": "APA",
+          "role": "Mid",
+          "pool": [
+            {
+              "champion": "Viktor",
+              "games": 18,
+              "wins": 6
+            },
+            {
+              "champion": "LeBlanc",
+              "games": 18,
+              "wins": 10
+            },
+            {
+              "champion": "Ryze",
+              "games": 17,
+              "wins": 8
+            },
+            {
+              "champion": "Mel",
+              "games": 9,
+              "wins": 5
+            },
+            {
+              "champion": "Ahri",
+              "games": 5,
+              "wins": 3
+            }
+          ]
+        },
+        {
+          "player": "Yeon",
+          "role": "Bot",
+          "pool": [
+            {
+              "champion": "Xayah",
+              "games": 18,
+              "wins": 12
+            },
+            {
+              "champion": "Lucian",
+              "games": 14,
+              "wins": 4
+            },
+            {
+              "champion": "Senna",
+              "games": 11,
+              "wins": 4
+            },
+            {
+              "champion": "Miss Fortune",
+              "games": 10,
+              "wins": 7
+            },
+            {
+              "champion": "Kalista",
+              "games": 4,
+              "wins": 1
+            }
+          ]
+        },
+        {
+          "player": "CoreJJ",
+          "role": "Support",
+          "pool": [
+            {
+              "champion": "Nautilus",
+              "games": 16,
+              "wins": 6
+            },
+            {
+              "champion": "Lulu",
+              "games": 16,
+              "wins": 6
+            },
+            {
+              "champion": "Leona",
+              "games": 12,
+              "wins": 4
+            },
+            {
+              "champion": "Alistar",
+              "games": 9,
+              "wins": 4
+            },
+            {
+              "champion": "Rakan",
+              "games": 2,
+              "wins": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "fearlessByGame": [
+    {
+      "game": 1,
+      "uniqueChampionsPerDraft": 10.0,
+      "comfortPickShare": 0.62,
+      "flexPickShare": 0.14,
+      "avgBansOnOpponentComfort": 1.2
+    },
+    {
+      "game": 2,
+      "uniqueChampionsPerDraft": 9.6,
+      "comfortPickShare": 0.51,
+      "flexPickShare": 0.19,
+      "avgBansOnOpponentComfort": 1.6
+    },
+    {
+      "game": 3,
+      "uniqueChampionsPerDraft": 9.2,
+      "comfortPickShare": 0.4,
+      "flexPickShare": 0.24,
+      "avgBansOnOpponentComfort": 2.1
+    },
+    {
+      "game": 4,
+      "uniqueChampionsPerDraft": 8.8,
+      "comfortPickShare": 0.29,
+      "flexPickShare": 0.29,
+      "avgBansOnOpponentComfort": 2.5
+    },
+    {
+      "game": 5,
+      "uniqueChampionsPerDraft": 8.4,
+      "comfortPickShare": 0.18,
+      "flexPickShare": 0.34,
+      "avgBansOnOpponentComfort": 3.0
+    }
+  ]
+}
