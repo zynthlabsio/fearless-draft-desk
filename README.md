@@ -53,7 +53,7 @@ Committed evidence: [`.idea/`](.idea/) (project module, VCS mapping, code style)
 
 - Draft data comes from the **official GRID starter dataset** for this hackathon (`cloud9esports/stl-hackathon-2026-grid-starter`). That data is proprietary and licensed only for building this hackathon project.
 - **Raw GRID files and any derivatives (decompressed feeds, extracted CSV/Parquet/SQLite, caches) are NEVER committed to this repository** — the ETL reads them from a sibling checkout via the `STL_DATA_DIR` environment variable, and `.gitignore` blocks `*.zst`, `*.jsonl`, `*.parquet`, `*.sqlite`, and `*.duckdb`. Only code and **aggregated results** live here, which the license allows.
-- ⚠️ **Current build uses a SAMPLE aggregate dataset.** `src/data/aggregates.json` shipped in this repo was produced by `tools/generate_sample_aggregates.py` — synthetic, fixed-seed, realistic aggregates used to develop and demo the app before the GRID ETL output is wired in. It is labelled "SAMPLE" in the JSON itself and in the UI. The numbers are **not** real pro-play statistics yet. The official GRID starter checkout is in place next to this repo; wiring the real ETL output (aggregates only, same schema) is the next step.
+- ✅ **Current build runs on the real GRID aggregates.** `src/data/aggregates.json` shipped in this repo was produced by `tools/etl_grid.py` from the official GRID starter dataset: **1,694 games / 728 series** of pro LoL (LCK, LEC, LTA North/South, LCS; patches 15.1–16.17), 154 champions and 38 teams. Picks, wins and player pools come from the dataset's meta tables; bans and first picks are recovered from the per-series event feeds and only counted for games whose feed pick set exactly matches the roster record (1,670 of 1,694 games). The earlier synthetic sample generator (`tools/generate_sample_aggregates.py`) is kept only as a development fixture.
 
 ## Project layout
 
@@ -63,9 +63,10 @@ src/
   analysis.ts     Tendency computations + ban recommendations
   main.ts         UI rendering & wiring
   types.ts        Shared types
-  data/aggregates.json   Aggregate tendency dataset (sample — see above)
+  data/aggregates.json   Aggregate tendency dataset (real GRID output — see above)
 tools/
-  generate_sample_aggregates.py   Sample aggregate generator (fixed seed)
+  etl_grid.py                     GRID -> aggregates ETL (reads STL_DATA_DIR, emits aggregates only)
+  generate_sample_aggregates.py   Sample aggregate generator (dev fixture, fixed seed)
 .idea/            WebStorm/PyCharm project config (committed as tooling evidence)
 .junie/           Junie agent guidelines (committed as tooling evidence)
 AI_SHOWCASE.md    AI-powered workflow story (bonus prize entry)
@@ -73,7 +74,7 @@ AI_SHOWCASE.md    AI-powered workflow story (bonus prize entry)
 
 ## Status
 
-v1 — working draft organizer + tendency panel with sample aggregates, **live on GitHub Pages** (link above; auto-deployed from `main` via GitHub Actions). Next: wire the real GRID ETL output (aggregates only), unit tests for the rules engine, and the ≤3-minute demo video.
+v1.1 — working draft organizer + tendency panel running on the **real GRID aggregates** (1,694 pro games), **live on GitHub Pages** (link above; auto-deployed from `main` via GitHub Actions). Next: unit tests for the rules engine and the ≤3-minute demo video.
 
 ## License
 

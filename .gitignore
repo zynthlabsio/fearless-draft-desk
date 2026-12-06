@@ -17,6 +17,10 @@ data-raw/
 .env
 .env.local
 
+# Python ETL local environment (tools/etl_grid.py)
+tools/.venv/
+__pycache__/
+
 # OS / editor noise (note: .idea/ and .junie/ are committed ON PURPOSE as
 # JetBrains tooling evidence for the hackathon; only local workspace files
 # inside .idea are ignored)

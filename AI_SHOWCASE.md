@@ -19,4 +19,4 @@ The single most valuable "AI workflow" artifact in this repo is not code — it 
 ## Honest limitations
 
 - AI-generated draft logic was **not** trusted blindly: the 20-step pick/ban order and the Fearless lock semantics were verified by hand against professional Fearless series, and the win-probability model is deliberately a transparent logistic formula (visible inputs) rather than a learned black box.
-- The shipped aggregate dataset in this build is synthetic sample data (clearly labelled in the repo and UI); the workflow above is what produces the real GRID aggregates for the final submission.
+- The shipped aggregate dataset in this build is the real GRID output: `tools/etl_grid.py` reads the official starter dataset from a sibling checkout and emits aggregates only (1,694 pro games; bans and first picks recovered from the event feeds and validated game-by-game against the roster records). An earlier synthetic sample dataset was used during initial development and is kept in the repo only as a fixture.

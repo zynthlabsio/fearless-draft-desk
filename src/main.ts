@@ -21,7 +21,7 @@ const data = aggregatesJson as Aggregates;
 const TEAM_NAMES = Object.keys(data.teams);
 const CHAMPION_NAMES = Object.keys(data.champions).sort();
 
-let state: SeriesState = newSeries(5, "Cloud9", "T1");
+let state: SeriesState = newSeries(5, "Cloud9 Kia", "T1");
 let roleFilter: Role = "All";
 let search = "";
 
