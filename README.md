@@ -4,6 +4,8 @@
 
 Built for the **Cloud9 × JetBrains "Sky's The Limit" Hackathon 2026 — Category 2 (LoL): Macro Scouting & Draft Management System**.
 
+**▶ Live demo: https://zynthlabsio.github.io/fearless-draft-desk/** — no install, runs entirely in the browser.
+
 Coaches still prep drafts in spreadsheets: one tab per opponent, hand-copied pick rates, and no tool that understands how a **Fearless Draft** series actually evolves — where every champion picked in Game 1 is gone for the rest of the series. Fearless Draft Desk replaces that spreadsheet chaos with one desk: run the whole series draft, watch the champion pool shrink under Fearless rules, and get ban recommendations backed by numbers (with sample sizes), not vibes.
 
 ## Features
@@ -51,7 +53,7 @@ Committed evidence: [`.idea/`](.idea/) (project module, VCS mapping, code style)
 
 - Draft data comes from the **official GRID starter dataset** for this hackathon (`cloud9esports/stl-hackathon-2026-grid-starter`). That data is proprietary and licensed only for building this hackathon project.
 - **Raw GRID files and any derivatives (decompressed feeds, extracted CSV/Parquet/SQLite, caches) are NEVER committed to this repository** — the ETL reads them from a sibling checkout via the `STL_DATA_DIR` environment variable, and `.gitignore` blocks `*.zst`, `*.jsonl`, `*.parquet`, `*.sqlite`, and `*.duckdb`. Only code and **aggregated results** live here, which the license allows.
-- ⚠️ **Current build uses a SAMPLE aggregate dataset.** `src/data/aggregates.json` shipped in this repo was produced by `tools/generate_sample_aggregates.py` — synthetic, fixed-seed, realistic aggregates used to develop and demo the app before the GRID ETL output is wired in. It is labelled "SAMPLE" in the JSON itself and in the UI. The numbers are **not** real pro-play statistics yet.
+- ⚠️ **Current build uses a SAMPLE aggregate dataset.** `src/data/aggregates.json` shipped in this repo was produced by `tools/generate_sample_aggregates.py` — synthetic, fixed-seed, realistic aggregates used to develop and demo the app before the GRID ETL output is wired in. It is labelled "SAMPLE" in the JSON itself and in the UI. The numbers are **not** real pro-play statistics yet. The official GRID starter checkout is in place next to this repo; wiring the real ETL output (aggregates only, same schema) is the next step.
 
 ## Project layout
 
@@ -71,7 +73,7 @@ AI_SHOWCASE.md    AI-powered workflow story (bonus prize entry)
 
 ## Status
 
-v1 — working draft organizer + tendency panel with sample aggregates. Next: wire the real GRID ETL output (aggregates only), unit tests for the rules engine, GitHub Pages demo deployment, and the ≤3-minute demo video.
+v1 — working draft organizer + tendency panel with sample aggregates, **live on GitHub Pages** (link above; auto-deployed from `main` via GitHub Actions). Next: wire the real GRID ETL output (aggregates only), unit tests for the rules engine, and the ≤3-minute demo video.
 
 ## License
 
